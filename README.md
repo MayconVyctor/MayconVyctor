@@ -22,7 +22,7 @@ public class Developer {
 
     String[] backend = {"Java", ".NET", "Python", "Go"};
     String[] frontend = {"React", "Angular", "JavaScript"};
-    String[] database = {"PostgreSQL", "MySQL", "SQL Server", "MongoDB"};
+    String[] database = {"PostgreSQL", "MySQL",, "MongoDB"};
     String[] tools = {"Git", "GitLab", "Docker", "Maven", "Linux"};
 }
 ```
