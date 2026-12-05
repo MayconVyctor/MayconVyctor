@@ -8,7 +8,7 @@
 Sou desenvolvedor de **Software** a mais de 2 anos, focado em construir sistemas escaláveis com **Java, .NET, Python e Go**. Minha trajetória começou no setor comercial, onde refinei habilidades de resolução de problemas e comunicação, que hoje aplico para entender requisitos de negócio e transformá-los em código eficiente. Atualmente, dedico-me ao desenvolvimento de softwares, APIs RESTful e à integração de modelos de IA para otimização de processos.
 
 - **Formação:** Graduando em Engenharia de Software Comercial pela Jala University
-- **Capacitação:** Desenvolvimento Backend Python pelo CEPEDI 
+- **Capacitação:** Desenvolvimento Backend com Python pelo CEPEDI 
 - **Contato:** mayconsantosfc11@gmail.com
 
 ##
