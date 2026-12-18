@@ -21,7 +21,7 @@ public class Developer {
     String location = "Vitoria da Conquista - BA ";
 
     String[] backend = {"Java", ".NET", "Python", "Go"};
-    String[] frontend = {"React", "Angular", "JavaScript"};
+    String[] frontend = {"React", "Angular", "JavaScript, HTML/CSS"};
     String[] database = {"PostgreSQL", "MySQL",, "MongoDB"};
     String[] tools = {"Git", "GitLab", "Docker", "Maven", "Linux"};
 }
